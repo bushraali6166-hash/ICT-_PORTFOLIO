@@ -1,2 +1,5 @@
-# ICT-_PORTFOLIO
-This repository contains my ICT portfolio, including coursework, assignments, and projects completed during my studies.
+# My ICT_PORTFOLIO
+NAME:BUSHRA 
+PROGRAM:BS SOFTWARE ENGINEERING 
+SEMESTER 1
+This repository is created for my ICT assignment 
